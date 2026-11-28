@@ -74,5 +74,3 @@ class Pengeluaran(Transaksi):
             f"({self.__prioritas}) | {self.get_deskripsi()} | "
             f"-Rp{self.get_nominal():,.0f}"
         )
-
-
