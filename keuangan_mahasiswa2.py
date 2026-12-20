@@ -1,4 +1,3 @@
-# Daftar kategori tetap (tuple)
 KATEGORI_MASUK = ('uang saku', 'beasiswa', 'part-time', 'lainnya')
 KATEGORI_KELUAR = ('makan', 'transport', 'kos', 'kuliah', 'hiburan', 'lainnya')
 
@@ -117,11 +116,11 @@ class Dompet:
         status = self.cek_status()
 
         print("\n-- Posisi Keuangan --")
-        print(f"Saldo      : Rp{self.__saldo:,}")
-        print(f"Pengeluaran: Rp{keluar:,} ({persen}%)")
-        print(f"Anggaran   : Rp{self.__anggaran:,}")
-        print(f"Sisa Budget: Rp{sisa:,}")
-        print(f"Status     : {status}")
+        print(f"Saldo        : Rp{self.__saldo:,}")
+        print(f"Pengeluaran  : Rp{keluar:,} ({persen}%)")
+        print(f"Anggaran     : Rp{self.__anggaran:,}")
+        print(f"Sisa Anggaran: Rp{sisa:,}")
+        print(f"Status       : {status}")
 
         if status == 'OVER BUDGET':
             print("Pengeluaran melewati batas anggaran atau saldo minus.")
@@ -203,8 +202,7 @@ def pilih_kategori(daftar):
         print("Pilihan tidak ada di daftar.")
 
 
-# Program utama
-print("=== Pengatur Keuangan Mahasiswa ===")
+print("=== SAKUKU (Pengatur Keuangan Kamu) ===")
 
 nama = ''
 while nama == '':
